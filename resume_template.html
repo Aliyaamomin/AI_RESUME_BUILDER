@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{{name}} - Resume</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        .container {
+            width: 900px;
+            margin: auto;
+            background: white;
+            display: flex;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        .left {
+            width: 35%;
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .left img {
+            border-radius: 50%;
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+        .left h1 {
+            font-size: 22px;
+        }
+        .right {
+            width: 65%;
+            padding: 20px;
+        }
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        p {
+            margin: 5px 0;
+        }
+        ul {
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            {% if photo_path %}
+            <img src="{{photo_path}}" alt="Profile Photo">
+            {% endif %}
+            <h1>{{name}}</h1>
+            <h3>{{title}}</h3>
+            <p>{{email}}</p>
+            <p>{{phone}}</p>
+            <p>{{address}}</p>
+        </div>
+        <div class="right">
+            <h2>Profile Summary</h2>
+            <p>{{summary}}</p>
+            <h2>Experience</h2>
+            <p>{{experience}}</p>
+            <h2>Education</h2>
+            <p>{{education}}</p>
+            <h2>Skills</h2>
+            <p>{{skills}}</p>
+            <h2>Software</h2>
+            <p>{{software}}</p>
+            <h2>Interests</h2>
+            <p>{{interests}}</p>
+        </div>
+    </div>
+</body>
+</html>
